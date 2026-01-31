@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Nani</title>
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="css\style.css">
+
+    <!-- Tailwind CS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header class="main-header p-[8px]">
+        <!-- Logo -->
+        <div class="logo"></div>
+
+        <!-- Navigation Menu -->
+        <nav class="flex">
+            <a class="border rounded p-2" href="#home-page">Home</a>
+            <a class="border rounded p-2" href="#our-profile-page">Our Profile</a>
+            <a class="border rounded p-2" href="#portofolio-page">Portofolio</a>
+            <a class="border rounded p-2" href="#message-us-page">Message Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Page Section -->
+        <section id="home-page" class="min-h-screen">
+            <!-- Hero Section -->
+            <div class="bg-gradient-to-r from-purple-500 to-purple-800 text-white text-center py-20">
+                <h1 class="text-4xl font-bold mb-4">Hi <span id="userName">Nani</span>, Welcome To Website</h1>
+                <p class="text-lg">find a way out of your problem with us</p>
+            </div>
+
+            <!-- Gallery Section -->
+            <div class="py-16 bg-white">
+                <h2 class="text-3xl font-bold text-center mb-12 tracking-widest">GALLERY</h2>
+                <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="h-64 bg-gradient-to-br from-gray-200 to-gray-300 rounded-lg shadow-lg"></div>
+                    <div class="h-64 bg-gradient-to-br from-gray-200 to-gray-300 rounded-lg shadow-lg"></div>
+                    <div class="h-64 bg-gradient-to-br from-gray-200 to-gray-300 rounded-lg shadow-lg"></div>
+                </div>
+            </div>
+
+            <!-- Headquarter Section -->
+            <div class="py-16 bg-gray-50">
+                <h2 class="text-3xl font-bold text-center mb-12">Our Headquarter</h2>
+                <div class="max-w-4xl mx-auto flex justify-center gap-20 flex-wrap">
+                    <div class="text-center">
+                        <div class="w-32 h-32 border-4 border-black rounded-full mx-auto mb-4"></div>
+                        <p class="text-lg font-semibold">Jakarta</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-32 h-32 border-4 border-black rounded-full mx-auto mb-4"></div>
+                        <p class="text-lg font-semibold">Bandung</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-32 h-32 border-4 border-black rounded-full mx-auto mb-4"></div>
+                        <p class="text-lg font-semibold">Surabaya</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Us Section -->
+        <section id="message-us-page" class="py-16 bg-white">
+            <h2 class="text-3xl font-bold text-center mb-12">Message Us</h2>
+            <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Form -->
+                <form id="messageForm" class="bg-gray-50 p-8 rounded-lg shadow-lg">
+                    <div class="mb-5">
+                        <label for="name" class="block mb-2 font-semibold">Name</label>
+                        <input type="text" id="name" name="name" class="w-full p-3 border border-gray-300 rounded" required>
+                    </div>
+                    <div class="mb-5">
+                        <label for="birthdate" class="block mb-2 font-semibold">Tanggal Lahir</label>
+                        <input type="date" id="birthdate" name="birthdate" class="w-full p-3 border border-gray-300 rounded" required>
+                    </div>
+                    <div class="mb-5">
+                        <label for="gender" class="block mb-2 font-semibold">Jenis Kelamin</label>
+                        <select id="gender" name="gender" class="w-full p-3 border border-gray-300 rounded" required>
+                            <option value="">Pilih</option>
+                            <option value="Laki-laki">Laki-laki</option>
+                            <option value="Perempuan">Perempuan</option>
+                        </select>
+                    </div>
+                    <div class="mb-5">
+                        <label for="message" class="block mb-2 font-semibold">Pesan</label>
+                        <textarea id="message" name="message" rows="4" class="w-full p-3 border border-gray-300 rounded" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-gradient-to-r from-purple-500 to-purple-800 text-white py-3 rounded-lg font-semibold hover:shadow-lg">Submit</button>
+                </form>
+
+                <!-- Contact Info -->
+                <div class="bg-gray-50 p-8 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-bold mb-6">Contact Us</h3>
+                    <div class="mb-4 p-3 bg-white rounded border-l-4 border-purple-500">
+                        <strong class="text-purple-600">Alamat:</strong> Jl. Rawabebek Indonesia
+                    </div>
+                    <div class="mb-4 p-3 bg-white rounded border-l-4 border-purple-500">
+                        <strong class="text-purple-600">Telpon:</strong> 0812-3456-7890
+                    </div>
+                    <div class="mb-4 p-3 bg-white rounded border-l-4 border-purple-500">
+                        <strong class="text-purple-600">Email:</strong> nani@gmail.com
+                    </div>
+                    <div class="mb-4 p-3 bg-white rounded border-l-4 border-purple-500">
+                        <strong class="text-purple-600">Fax:</strong> +12345
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Values Display -->
+            <div id="formValues" class="hidden max-w-6xl mx-auto px-4 mt-8 p-8 bg-blue-50 rounded-lg border-2 border-purple-500"></div>
+        </section>
+
+        <!-- Our Profile Page Section -->
+        <section id="our-profile-page" class="min-h-screen">
+            <!-- Photo Banner -->
+            <div class="bg-gradient-to-r from-purple-500 to-purple-800 text-white text-center py-32">
+                <h1 class="text-5xl font-bold mb-4">Our Company Profile</h1>
+                <p class="text-xl">Excellence in Everything We Do</p>
+            </div>
+
+            <!-- About the Company -->
+            <div class="py-20 bg-white">
+                <div class="max-w-6xl mx-auto px-4">
+                    <h2 class="text-4xl font-bold text-center mb-12">About The Company</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <p class="mb-6 text-lg text-justify leading-relaxed">We are a leading company dedicated to providing innovative solutions and exceptional services to our clients worldwide. With over 20 years of experience in the industry, we have built a reputation for excellence, reliability, and customer satisfaction.</p>
+                            <p class="text-lg text-justify leading-relaxed">Our team of dedicated professionals works tirelessly to ensure that every project we undertake meets the highest standards of quality and exceeds our clients' expectations.</p>
+                        </div>
+                        <div class="flex justify-center">
+                            <div class="w-full h-80 bg-gradient-to-br from-gray-200 to-gray-300 rounded-lg shadow-lg flex items-center justify-center text-gray-500 text-xl">Company Image</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vision and Mission -->
+            <div class="py-20 bg-gradient-to-br from-gray-100 to-gray-300">
+                <div class="max-w-6xl mx-auto px-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-16">
+                        <div class="bg-white p-10 rounded-2xl shadow-xl text-center">
+                            <div class="text-5xl mb-6">👁️</div>
+                            <h3 class="text-2xl font-bold mb-6 text-purple-600">Our Vision</h3>
+                            <p class="text-lg leading-relaxed text-gray-600">To be the global leader in our industry, recognized for innovation, quality, and sustainable business practices that create lasting value for our stakeholders and communities.</p>
+                        </div>
+                        <div class="bg-white p-10 rounded-2xl shadow-xl text-center">
+                            <div class="text-5xl mb-6">🎯</div>
+                            <h3 class="text-2xl font-bold mb-6 text-purple-600">Our Mission</h3>
+                            <p class="text-lg leading-relaxed text-gray-600">To deliver exceptional products and services that exceed customer expectations, foster innovation and growth, and create a positive impact on society while maintaining the highest standards of integrity and professionalism.</p>
+                        </div>
+                    </div>
+
+                    <!-- Core Values -->
+                    <div class="bg-white p-10 rounded-2xl shadow-xl">
+                        <h3 class="text-3xl font-bold text-center mb-10">Core Values</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div class="p-6 bg-gradient-to-br from-gray-50 to-gray-100 rounded-lg border-l-4 border-purple-500">
+                                <strong class="block text-xl mb-3 text-purple-600">Integrity</strong>
+                                <p class="text-gray-600">We operate with honesty and transparency in all our dealings</p>
+                            </div>
+                            <div class="p-6 bg-gradient-to-br from-gray-50 to-gray-100 rounded-lg border-l-4 border-purple-500">
+                                <strong class="block text-xl mb-3 text-purple-600">Innovation</strong>
+                                <p class="text-gray-600">We continuously seek creative solutions and embrace change</p>
+                            </div>
+                            <div class="p-6 bg-gradient-to-br from-gray-50 to-gray-100 rounded-lg border-l-4 border-purple-500">
+                                <strong class="block text-xl mb-3 text-purple-600">Excellence</strong>
+                                <p class="text-gray-600">We strive for the highest quality in everything we do</p>
+                            </div>
+                            <div class="p-6 bg-gradient-to-br from-gray-50 to-gray-100 rounded-lg border-l-4 border-purple-500">
+                                <strong class="block text-xl mb-3 text-purple-600">Teamwork</strong>
+                                <p class="text-gray-600">We collaborate effectively to achieve common goals</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <p>Created by nanifitria</p>
+    </footer>
+    
+    <!-- Javascript External -->
+    <script src="js\script.js"></script>
+</body>
+</html>
